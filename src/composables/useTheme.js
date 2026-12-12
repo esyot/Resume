@@ -14,7 +14,7 @@ const readStored = () => {
 
 const systemPrefersDark = () =>
   typeof window !== "undefined" &&
-  !!window.matchMedia?.("(prefers-color-scheme: light)").matches;
+  !!window.matchMedia?.("(prefers-color-scheme: dark)").matches;
 
 const stored = readStored();
 const isDark = ref(stored ? stored === "dark" : systemPrefersDark());

@@ -541,10 +541,9 @@ const openBookingGmail = () => {
     const body = encodeURIComponent(
       `Hi Rei,\n\nI just checked out "${projectName}" on your portfolio and would love to request a walkthrough.\n\nPreferred Schedule: ${preferredTime}\nNotes: ${bodyMessage}\n\nBest regards,\n${visitorName}`,
     );
-    window.open(
-      `https://mail.google.com/mail/?view=cm&fs=1&to=rei.nhard3367@gmail.com&su=${subject}&body=${body}`,
-      "_blank",
-    );
+    // mailto opens the visitor's own mail app; Gmail-only links fail for
+    // anyone not signed in to Gmail.
+    window.location.href = `mailto:rei.nhard3367@gmail.com?subject=${subject}&body=${body}`;
     bookingForm.value = { name: "", preferredTime: "", message: "" };
   }, 500);
 };
