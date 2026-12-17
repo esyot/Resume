@@ -163,6 +163,33 @@ Powered by Next.js and Prisma ORM over a relational PostgreSQL architecture, thi
     ],
   },
   {
+    name: "Unflatten",
+    live: "https://unflatten.wasmer.app/",
+    repo: null,
+    featured: false,
+    thumbnail: "assets/images/projects/unflatten/1.png",
+    role: "Creator",
+    metrics: [
+      "Flat poster → editable layers",
+      "Runs fully in the browser",
+      "Free, no account or API key",
+    ],
+    description:
+      "Free browser tool that turns a flat poster image back into editable layers — every text line, photo, shape and cut-out becomes its own layer you can edit, move, resize or replace.",
+    full_details: `A free, in-browser tool that rebuilds a finished poster image as an editable design, so a flat PNG or JPEG can be updated without the original design file. It does not generate or redesign anything; it only separates what is already there. Key features include:
+
+• **Automatic Layer Detection**: Text is read with OCR and becomes editable text layers, photos and objects are cut out, shapes, cards and logos are traced to their outlines, and the background behind them is filled in.
+• **Guided Detection**: Users can paint over the text, objects and graphics they want as layers before analysis, while everything unpainted stays in the background.
+• **Full Design Editor**: Retype and restyle text with matching or uploaded fonts, replace or flip photos, remove backgrounds, add shapes and lines, reorder layers, and work with rulers, guides and snapping.
+• **Image Clean-Up Tools**: Erase, smart erase, heal and remove-object brushes for tidying up photos and cut-outs.
+• **Private by Design**: Open-source models run directly in the browser, so posters are never uploaded. Designs are saved locally and exported as PNG or JPG.
+
+No sign-up, no API key and no server-side processing: the whole pipeline runs on the visitor's own machine.`,
+    status: "Shipped",
+    statusColor: "green",
+    images: ["assets/images/projects/unflatten/1.png"],
+  },
+  {
     name: "Buzyness",
     live: "https://buzyness.netlify.app/",
     repo: null,

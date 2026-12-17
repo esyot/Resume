@@ -23,6 +23,8 @@
     />
 
     <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Reinhard Esteban — Resume" />
+    <meta property="og:locale" content="en_PH" />
     <meta
       property="og:title"
       content="Reinhard Esteban — Freelance Full-Stack Developer"
@@ -39,6 +41,9 @@
       property="og:image"
       content="https://resteban-resume.vercel.app/assets/images/profile_img.jpg"
     />
+    <meta property="og:image:alt" content="Portrait of Reinhard Esteban" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
 
     <meta name="twitter:card" content="summary_large_image" />
     <meta
@@ -53,38 +58,72 @@
       name="twitter:image"
       content="https://resteban-resume.vercel.app/assets/images/profile_img.jpg"
     />
+    <meta name="twitter:image:alt" content="Portrait of Reinhard Esteban" />
+
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta name="theme-color" content="#060b14" />
+
+    <link rel="sitemap" type="application/xml" href="/sitemap.xml" />
 
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "Person",
-        "name": "Reinhard Esteban",
-        "jobTitle": "Freelance Full-Stack Developer",
-        "url": "https://resteban-resume.vercel.app/home",
-        "email": "mailto:rei.nhard3367@gmail.com",
-        "image": "https://resteban-resume.vercel.app/assets/images/profile_img.jpg",
-        "sameAs": [
-          "https://github.com/esyot",
-          "https://www.linkedin.com/in/reinhard-esteban/"
-        ],
-        "knowsAbout": [
-          "Laravel",
-          "React",
-          "Next.js",
-          "Vue",
-          "Inertia.js",
-          "TypeScript",
-          "PostgreSQL",
-          "Prisma",
-          "Tailwind CSS",
-          "Full-Stack Development",
-          "AI Integration",
-          "Claude / LLM APIs"
-        ],
-        "address": {
-          "@type": "PostalAddress",
-          "addressCountry": "PH"
-        }
+        "@graph": [
+          {
+            "@type": "Person",
+            "@id": "https://resteban-resume.vercel.app/#person",
+            "name": "Reinhard Esteban",
+            "jobTitle": "Freelance Full-Stack Developer",
+            "url": "https://resteban-resume.vercel.app/home",
+            "email": "mailto:rei.nhard3367@gmail.com",
+            "image": "https://resteban-resume.vercel.app/assets/images/profile_img.jpg",
+            "sameAs": [
+              "https://github.com/esyot",
+              "https://www.linkedin.com/in/reinhard-esteban/"
+            ],
+            "knowsAbout": [
+              "Laravel",
+              "React",
+              "Next.js",
+              "Vue",
+              "Inertia.js",
+              "TypeScript",
+              "PostgreSQL",
+              "Prisma",
+              "Tailwind CSS",
+              "Full-Stack Development",
+              "AI Integration",
+              "Claude / LLM APIs"
+            ],
+            "knowsLanguage": ["en", "fil"],
+            "address": {
+              "@type": "PostalAddress",
+              "addressCountry": "PH"
+            }
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://resteban-resume.vercel.app/#website",
+            "url": "https://resteban-resume.vercel.app/home",
+            "name": "Reinhard Esteban — Resume",
+            "inLanguage": "en-PH",
+            "publisher": {
+              "@id": "https://resteban-resume.vercel.app/#person"
+            }
+          },
+          {
+            "@type": "ProfilePage",
+            "@id": "https://resteban-resume.vercel.app/home#profile",
+            "url": "https://resteban-resume.vercel.app/home",
+            "name": "Reinhard Esteban — Freelance Full-Stack Developer",
+            "isPartOf": {
+              "@id": "https://resteban-resume.vercel.app/#website"
+            },
+            "mainEntity": {
+              "@id": "https://resteban-resume.vercel.app/#person"
+            }
+          }
+        ]
       }
     </script>
 
@@ -93,15 +132,14 @@
       rel="stylesheet"
       href="https://cdn.jsdelivr.net/gh/esyot/freecon@49c9bee/freecon.css"
     />
+    <style>
+      body {
+        margin: 0;
+      }
+    </style>
   </head>
   <body>
     <div id="app"></div>
     <script type="module" src="/src/main.js"></script>
   </body>
 </html>
-
-<style>
-  body {
-    margin: 0;
-  }
-</style>
