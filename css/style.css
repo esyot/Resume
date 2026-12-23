@@ -342,8 +342,8 @@ main { position: relative; }
 
 /* ---------- Work ---------- */
 
-.work, .tools, .offer { min-height: 0; align-content: start; padding-block: var(--section-gap); }
-.work > *, .tools > *, .offer > * { grid-column: 1 / -1; }
+.work, .tools, .pages, .offer { min-height: 0; align-content: start; padding-block: var(--section-gap); }
+.work > *, .tools > *, .pages > *, .offer > * { grid-column: 1 / -1; }
 .work-top { display: grid; margin-bottom: var(--space-2xl); }
 .work-head { margin-bottom: 0; max-width: 18ch; }
 
@@ -422,6 +422,13 @@ a.project:hover .project-title, a.project:focus-visible .project-title { color: 
 .project-art--poster img, .project-art--center img { object-position: center; }
 .project-art--light { background: var(--color-poster); }
 .project-art--light img { object-fit: contain; padding: var(--space-md); }
+
+/* ---------- Public figure pages ---------- */
+
+.pages-head { max-width: 20ch; }
+.pages-lede { margin: 0 0 var(--space-2xl); max-width: 54ch; color: var(--color-ink-2); }
+.pages-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-2xl) var(--gap-columns); }
+.pages-grid .project { grid-column: auto; }
 
 /* ---------- The offer ---------- */
 
@@ -545,7 +552,7 @@ a.project:hover .project-title, a.project:focus-visible .project-title { color: 
   .ticker { transform: rotate(-1.2deg); }
   .scroll-cue { display: none; }
   .project { grid-column: 1 / -1; }
-  .steps, .tools-grid { grid-template-columns: minmax(0, 1fr); }
+  .steps, .tools-grid, .pages-grid { grid-template-columns: minmax(0, 1fr); }
   .more-list a { grid-template-columns: minmax(0, 1fr) 2rem; gap: var(--space-2xs) var(--space-md); }
   .more-name, .more-line, .more-tags { grid-column: 1; }
   .more-go { grid-column: 2; grid-row: 1; }
