@@ -1,145 +1,599 @@
-<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" href="/assets/images/profile_img.jpg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Reinhard Esteban, full-stack web developer</title>
+  <meta name="description" content="Reinhard Esteban is a full-stack web developer from the Philippines building secure, high-performance web apps with Laravel, React, Vue and Inertia.js: POS and ERP systems, booking platforms, dashboards and AI tools." />
+  <meta name="theme-color" content="#060b14" />
+  <meta name="color-scheme" content="dark" />
 
-    <title>
-      Reinhard Esteban — Freelance Full-Stack Developer · Custom Business Software
-    </title>
-    <meta
-      name="description"
-      content="Freelance full-stack developer in the Philippines. I build custom business software: POS and inventory systems, online booking with GCash and PayMongo, custom AI integrations, dashboards and SaaS. Laravel, React, Next.js. Free prototype before you pay."
-    />
-    <meta name="author" content="Reinhard Esteban" />
-    <meta
-      name="keywords"
-      content="Reinhard Esteban, freelance web developer Philippines, custom POS system, inventory system, booking system GCash PayMongo, AI integration for business, custom AI chatbot, hire full-stack developer, Laravel developer, React developer, Next.js developer"
-    />
-    <link
-      rel="canonical"
-      href="https://resteban-resume.vercel.app/home"
-    />
-
-    <meta property="og:type" content="website" />
-    <meta property="og:site_name" content="Reinhard Esteban — Resume" />
-    <meta property="og:locale" content="en_PH" />
-    <meta
-      property="og:title"
-      content="Reinhard Esteban — Freelance Full-Stack Developer"
-    />
-    <meta
-      property="og:description"
-      content="Custom POS, booking, AI and business systems. 10 projects shipped. Your first prototype is free: see it working before you pay."
-    />
-    <meta
-      property="og:url"
-      content="https://resteban-resume.vercel.app/home"
-    />
-    <meta
-      property="og:image"
-      content="https://resteban-resume.vercel.app/assets/images/profile_img.jpg"
-    />
-    <meta property="og:image:alt" content="Portrait of Reinhard Esteban" />
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
-
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta
-      name="twitter:title"
-      content="Reinhard Esteban — Freelance Full-Stack Developer"
-    />
-    <meta
-      name="twitter:description"
-      content="Custom POS, booking, AI and business systems. Your first prototype is free."
-    />
-    <meta
-      name="twitter:image"
-      content="https://resteban-resume.vercel.app/assets/images/profile_img.jpg"
-    />
-    <meta name="twitter:image:alt" content="Portrait of Reinhard Esteban" />
-
-    <meta name="robots" content="index, follow, max-image-preview:large" />
-    <meta name="theme-color" content="#060b14" />
-
-    <link rel="sitemap" type="application/xml" href="/sitemap.xml" />
-
-    <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@graph": [
-          {
-            "@type": "Person",
-            "@id": "https://resteban-resume.vercel.app/#person",
-            "name": "Reinhard Esteban",
-            "jobTitle": "Freelance Full-Stack Developer",
-            "url": "https://resteban-resume.vercel.app/home",
-            "email": "mailto:rei.nhard3367@gmail.com",
-            "image": "https://resteban-resume.vercel.app/assets/images/profile_img.jpg",
-            "sameAs": [
-              "https://github.com/esyot",
-              "https://www.linkedin.com/in/reinhard-esteban/"
-            ],
-            "knowsAbout": [
-              "Laravel",
-              "React",
-              "Next.js",
-              "Vue",
-              "Inertia.js",
-              "TypeScript",
-              "PostgreSQL",
-              "Prisma",
-              "Tailwind CSS",
-              "Full-Stack Development",
-              "AI Integration",
-              "Claude / LLM APIs"
-            ],
-            "knowsLanguage": ["en", "fil"],
-            "address": {
-              "@type": "PostalAddress",
-              "addressCountry": "PH"
-            }
-          },
-          {
-            "@type": "WebSite",
-            "@id": "https://resteban-resume.vercel.app/#website",
-            "url": "https://resteban-resume.vercel.app/home",
-            "name": "Reinhard Esteban — Resume",
-            "inLanguage": "en-PH",
-            "publisher": {
-              "@id": "https://resteban-resume.vercel.app/#person"
-            }
-          },
-          {
-            "@type": "ProfilePage",
-            "@id": "https://resteban-resume.vercel.app/home#profile",
-            "url": "https://resteban-resume.vercel.app/home",
-            "name": "Reinhard Esteban — Freelance Full-Stack Developer",
-            "isPartOf": {
-              "@id": "https://resteban-resume.vercel.app/#website"
-            },
-            "mainEntity": {
-              "@id": "https://resteban-resume.vercel.app/#person"
-            }
-          }
-        ]
+  <!-- Import map first: the boot script below modulepreloads three.js, which resolves through it.
+       The minified build is about half the size of three.module.js. -->
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
       }
-    </script>
+    }
+  </script>
 
-    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-    <link
-      rel="stylesheet"
-      href="https://cdn.jsdelivr.net/gh/esyot/freecon@49c9bee/freecon.css"
-    />
-    <style>
-      body {
-        margin: 0;
+  <!-- Critical CSS: only what the preloader needs, inlined so the logo paints on the first frame -->
+  <style>
+    :root { --boot-paper: #060b14; --boot-ink: #e8eef6; --boot-muted: #8b9ab3; --boot-track: #17233a; --boot-accent: #38bdf8; --boot-mono: ui-monospace, "SF Mono", Menlo, monospace; --boot-sans: ui-sans-serif, system-ui, sans-serif; }
+    .boot { display: none; }
+    .js .boot {
+      position: fixed; inset: 0; z-index: 1000;
+      display: grid; place-items: center;
+      background: var(--boot-paper); color: var(--boot-ink);
+      transition: opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1), visibility 0s linear 0.7s;
+    }
+    .js.is-loaded .boot { opacity: 0; visibility: hidden; pointer-events: none; }
+    .boot-inner { display: grid; justify-items: center; gap: 20px; transition: transform 0.7s cubic-bezier(0.16, 1, 0.3, 1); }
+    .is-loaded .boot-inner { transform: scale(0.94); }
+    .boot-logo { width: clamp(72px, 12vmin, 104px); height: auto; overflow: visible; }
+    .boot-logo .b-tile { fill: var(--boot-accent); transform-origin: 32px 32px; animation: boot-pop 0.7s cubic-bezier(0.34, 1.56, 0.64, 1) both; }
+    .boot-logo .b-r { fill: none; stroke: var(--boot-paper); stroke-width: 6.5; stroke-linejoin: round; stroke-dasharray: 1; stroke-dashoffset: 1; animation: boot-draw 0.9s cubic-bezier(0.65, 0, 0.35, 1) 0.35s forwards; }
+    .boot-logo .b-cur { fill: var(--boot-paper); opacity: 0; animation: boot-blink 1s steps(1) 1.2s infinite; }
+    @keyframes boot-pop { from { transform: scale(0) rotate(-20deg); } }
+    @keyframes boot-draw { to { stroke-dashoffset: 0; } }
+    @keyframes boot-blink { 0% { opacity: 1; } 50% { opacity: 0; } }
+    .boot-name { margin: 0; font: 600 15px/1 var(--boot-sans); color: var(--boot-ink); }
+    .boot-meter { position: relative; width: min(220px, 56vw); height: 2px; margin-top: var(--space-xs, 8px); background: var(--boot-track); overflow: hidden; }
+    .boot-fill { position: absolute; inset: 0; background: var(--boot-accent); transform: scaleX(0); transform-origin: 0 50%; will-change: transform; }
+    .boot-status { display: flex; justify-content: space-between; gap: var(--space-lg, 24px); width: min(220px, 56vw); margin: 0; font: 400 13px/1 var(--boot-sans); color: var(--boot-muted); }
+    .boot-status span:last-child { font: 400 13px/1 var(--boot-mono); font-variant-numeric: tabular-nums; color: var(--boot-ink); }
+    @media (prefers-reduced-motion: reduce) {
+      .boot-logo .b-tile, .boot-logo .b-r { animation: none; stroke-dashoffset: 0; }
+      .boot-logo .b-cur { animation: none; opacity: 1; }
+      .boot-inner, .js .boot { transition-duration: 0.01ms; }
+    }
+  </style>
+
+  <!-- Boot: device tier, early fetches for the heavy props, and the preloader's progress model -->
+  <script>
+    (function () {
+      var d = document, de = d.documentElement, w = window, nav = navigator;
+      de.className = de.className.replace("no-js", "js");
+
+      /* Device tier: lite = no 3D (Save-Data, 2G, very low memory); low = 3D at reduced cost */
+      var conn = nav.connection || {}, q = location.search, mem = nav.deviceMemory || 8, cores = nav.hardwareConcurrency || 8;
+      var lite = /[?&]lite\b/.test(q) || (!/[?&]full\b/.test(q) && (!!conn.saveData || /2g$/.test(conn.effectiveType || "") || mem < 2));
+      var low = !lite && (cores <= 4 || mem <= 4 || matchMedia("(pointer: coarse)").matches);
+      de.classList.add(lite ? "tier-lite" : low ? "tier-low" : "tier-high");
+      var reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+      /* Start the heavy downloads now, in parallel with HTML/CSS parsing */
+      function hint(rel, href, extra) {
+        var l = d.createElement("link"); l.rel = rel; l.href = href;
+        for (var k in extra) l.setAttribute(k, extra[k]);
+        d.head.appendChild(l);
       }
-    </style>
-  </head>
-  <body>
-    <div id="app"></div>
-    <script type="module" src="/src/main.js"></script>
-  </body>
+      if (!lite) {
+        hint("preload", "assets/3d/model-web.glb?v=2", { as: "fetch", crossorigin: "anonymous", type: "model/gltf-binary", fetchpriority: "high" });
+        var cdn = "https://cdn.jsdelivr.net/npm/three@0.170.0/";
+        ["build/three.module.min.js", "examples/jsm/loaders/GLTFLoader.js", "examples/jsm/utils/BufferGeometryUtils.js",
+         "examples/jsm/libs/meshopt_decoder.module.js", "examples/jsm/environments/RoomEnvironment.js",
+         "examples/jsm/geometries/RoundedBoxGeometry.js"].forEach(function (p) { hint("modulepreload", cdn + p, { crossorigin: "anonymous" }); });
+        ["js/scene.js", "js/props.js", "js/body.js"].forEach(function (p) { hint("modulepreload", p); });
+      }
+
+      /* Weighted progress across every heavy prop the first screen needs */
+      var tasks = {}, total = 0, t0 = performance.now(), shown = 0, revealed = false;
+      var LABELS = { fonts: "Type", figure: "Portrait", page: "Page", model: "3D figure", gpu: "Lighting" };
+      function add(n, wt) { tasks[n] = { w: wt, p: 0 }; total += wt; }
+      add("fonts", 1); add("figure", 1); add("page", 1);
+      if (!lite) { add("model", 7); add("gpu", 1); }
+      function progress() { var s = 0; for (var k in tasks) s += tasks[k].w * tasks[k].p; return s / total; }
+      function set(n, p) { if (tasks[n]) tasks[n].p = Math.max(tasks[n].p, Math.min(1, p || 0)); }
+      function current() { var best = null, bw = 0; for (var k in tasks) { var r = tasks[k].w * (1 - tasks[k].p); if (r > bw) { bw = r; best = k; } } return best ? LABELS[best] : "Ready"; }
+
+      var MIN = reduced ? 0 : 1300, MAX = lite ? 6000 : 14000;
+      function reveal() {
+        if (revealed) return; revealed = true;
+        de.classList.add("is-loaded");
+        var b = d.getElementById("boot");
+        if (b) { b.setAttribute("aria-busy", "false"); setTimeout(function () { b.hidden = true; }, 900); }
+        d.dispatchEvent(new Event("boot:revealed"));
+      }
+      var lastF = t0;
+      function frame(now) {
+        if (revealed) return;
+        now = now || performance.now();
+        var target = progress(), el = now - t0, dt = Math.min(0.1, Math.max(0, (now - lastF) / 1000));
+        lastF = now;
+        /* time-based easing: the bar glides at the same speed on 30Hz phones and 120Hz screens */
+        shown += (target - shown) * (reduced ? 1 : 1 - Math.exp(-dt * 9));
+        if (target >= 1 && target - shown < 0.004) shown = 1;
+        var fill = d.getElementById("bootFill"), pct = d.getElementById("bootPct"), lab = d.getElementById("bootLabel"), b = d.getElementById("boot");
+        if (fill) {
+          fill.style.transform = "scaleX(" + shown.toFixed(4) + ")";
+          var v = Math.round(shown * 100);
+          pct.textContent = v + "%"; lab.textContent = current();
+          b.setAttribute("aria-valuenow", v);
+        }
+        if ((shown >= 1 && el >= MIN) || el >= MAX) return reveal();
+        requestAnimationFrame(frame);
+      }
+      requestAnimationFrame(frame);
+      /* Safety net that does not depend on rAF (which pauses in background tabs and throttles
+         on busy phones): reveal once everything is in, or at the hard cap regardless */
+      var poll = setInterval(function () {
+        var el = performance.now() - t0;
+        if (revealed) return clearInterval(poll);
+        if ((progress() >= 1 && el >= MIN + 500) || el >= MAX) { shown = 1; clearInterval(poll); reveal(); }
+      }, 250);
+
+      /* Page + fonts: after load, make sure the three faces in use are decoded */
+      w.addEventListener("load", function () {
+        set("page", 1);
+        var f = d.fonts;
+        if (!f || !f.load) return set("fonts", 1);
+        Promise.all([
+          f.load('900 1em Archivo', "REINHARD"),
+          f.load('800 1em Archivo'),
+          f.load("400 1em Geist"),
+          f.load('500 1em "Geist Mono"')
+        ]).then(function () { set("fonts", 1); }, function () { set("fonts", 1); });
+      });
+      /* Hero portrait: wait until it is decoded, so it never pops in */
+      d.addEventListener("DOMContentLoaded", function () {
+        var img = d.getElementById("heroFallback");
+        if (!img) return set("figure", 1);
+        var ok = function () { set("figure", 1); };
+        if (img.decode) img.decode().then(ok, ok);
+        else if (img.complete) ok(); else { img.onload = img.onerror = ok; }
+      });
+      /* Coming back through the back/forward cache: never show the loader again */
+      w.addEventListener("pageshow", function (e) { if (e.persisted) { shown = 1; reveal(); } });
+
+      w.__boot = {
+        lite: lite, low: low, reduced: reduced, set: set,
+        no3d: function () { set("model", 1); set("gpu", 1); },
+        get revealed() { return revealed; }
+      };
+    })();
+  </script>
+
+  <link rel="icon" href="assets/logo/favicon.svg?v=4" type="image/svg+xml" />
+  <link rel="icon" href="assets/logo/favicon-32.png?v=4" sizes="32x32" type="image/png" />
+  <link rel="apple-touch-icon" href="assets/logo/apple-touch-icon.png?v=4" />
+  <link rel="manifest" href="manifest.webmanifest" />
+
+  <!-- Warm up third-party connections before they are needed -->
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  <!-- Hero portrait: right-sized, modern format, highest priority -->
+  <link rel="preload" as="image" type="image/avif" fetchpriority="high"
+        imagesrcset="assets/images/figure-320.avif?v=2 320w, assets/images/figure-560.avif?v=2 560w, assets/images/figure-840.avif?v=2 840w"
+        imagesizes="(max-width: 61.24rem) 14.3vh, 24.9vh" />
+
+  <!-- Styles fetched in parallel (no @import waterfall) -->
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/style.css" />
+
+  <!-- Web fonts, non-blocking: Archivo (variable width + weight) for display, Geist for text, Geist Mono for labels -->
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&family=Geist:wght@300..600&family=Geist+Mono:wght@400..600&display=swap" onload="this.onload=null;this.rel='stylesheet'" />
+  <noscript>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&family=Geist:wght@300..600&family=Geist+Mono:wght@400..600&display=swap" />
+  </noscript>
+
+</head>
+<body>
+  <!--
+    EDIT ME: all personal content lives in this file.
+    Search for "EDIT" to find each spot to replace.
+  -->
+
+  <!-- Preloader: inline logo (no request) pops in while the heavy props load; see the boot script in <head> -->
+  <div class="boot" id="boot" role="progressbar" aria-label="Loading Reinhard Esteban’s portfolio" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-busy="true">
+    <div class="boot-inner">
+      <svg class="boot-logo" viewBox="0 0 64 64" aria-hidden="true">
+        <rect class="b-tile" width="64" height="64" rx="17"/>
+        <path class="b-r" pathLength="1" d="M16 47V17h12.5a9 9 0 0 1 0 18H16M28 35l10 12"/>
+        <rect class="b-cur" x="43" y="42.5" width="9" height="5"/>
+      </svg>
+      <p class="boot-name">Reinhard Esteban</p>
+      <div class="boot-meter" aria-hidden="true"><span class="boot-fill" id="bootFill"></span></div>
+      <p class="boot-status" aria-hidden="true"><span id="bootLabel">Loading</span><span id="bootPct">0%</span></p>
+    </div>
+  </div>
+
+  <!-- Brand marks from Simple Icons (CC0), drawn in currentColor -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <symbol id="i-github" viewBox="0 0 24 24"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></symbol>
+    <symbol id="i-facebook" viewBox="0 0 24 24"><path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24"><path d="M12 0C8.74 0 8.333.015 7.053.072 5.775.132 4.905.333 4.14.63c-.789.306-1.459.717-2.126 1.384S.935 3.35.63 4.14C.333 4.905.131 5.775.072 7.053.012 8.333 0 8.74 0 12s.015 3.667.072 4.947c.06 1.277.261 2.148.558 2.913.306.788.717 1.459 1.384 2.126.667.666 1.336 1.079 2.126 1.384.766.296 1.636.499 2.913.558C8.333 23.988 8.74 24 12 24s3.667-.015 4.947-.072c1.277-.06 2.148-.262 2.913-.558.788-.306 1.459-.718 2.126-1.384.666-.667 1.079-1.335 1.384-2.126.296-.765.499-1.636.558-2.913.06-1.28.072-1.687.072-4.947s-.015-3.667-.072-4.947c-.06-1.277-.262-2.149-.558-2.913-.306-.789-.718-1.459-1.384-2.126C21.319 1.347 20.651.935 19.86.63c-.765-.297-1.636-.499-2.913-.558C15.667.012 15.26 0 12 0zm0 2.16c3.203 0 3.585.016 4.85.071 1.17.055 1.805.249 2.227.415.562.217.96.477 1.382.896.419.42.679.819.896 1.381.164.422.36 1.057.413 2.227.057 1.266.07 1.646.07 4.85s-.015 3.585-.074 4.85c-.061 1.17-.256 1.805-.421 2.227-.224.562-.479.96-.899 1.382-.419.419-.824.679-1.38.896-.42.164-1.065.36-2.235.413-1.274.057-1.649.07-4.859.07-3.211 0-3.586-.015-4.859-.074-1.171-.061-1.816-.256-2.236-.421-.569-.224-.96-.479-1.379-.899-.421-.419-.69-.824-.9-1.38-.165-.42-.359-1.065-.42-2.235-.045-1.26-.061-1.649-.061-4.844 0-3.196.016-3.586.061-4.861.061-1.17.255-1.814.42-2.234.21-.57.479-.96.9-1.381.419-.419.81-.689 1.379-.898.42-.166 1.051-.361 2.221-.421 1.275-.045 1.65-.06 4.859-.06l.045.03zm0 3.678c-3.405 0-6.162 2.76-6.162 6.162 0 3.405 2.76 6.162 6.162 6.162 3.405 0 6.162-2.76 6.162-6.162 0-3.405-2.76-6.162-6.162-6.162zM12 16c-2.21 0-4-1.79-4-4s1.79-4 4-4 4 1.79 4 4-1.79 4-4 4zm7.846-10.405c0 .795-.646 1.44-1.44 1.44-.795 0-1.44-.646-1.44-1.44 0-.794.646-1.439 1.44-1.439.793-.001 1.44.645 1.44 1.439z"/></symbol>
+  </svg>
+
+  <a class="skip" href="#services">Skip to content</a>
+
+  <!-- Background: blueprint grid and a spotlight that follows the pointer -->
+  <div class="backdrop" aria-hidden="true"><div class="grid"></div><div class="spotlight" id="spotlight"></div></div>
+
+  <!-- 3D stage (fixed behind content) -->
+  <canvas id="stage" aria-hidden="true"></canvas>
+
+  <!-- Nav -->
+  <header class="nav" id="nav">
+    <a href="#top" class="wordmark" aria-label="Reinhard Esteban, back to top">Reinhard Esteban</a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#services"><span data-text="Services">Services</span></a>
+      <a href="#process"><span data-text="How I build">How I build</span></a>
+      <a href="#record"><span data-text="Track record">Track record</span></a>
+      <a href="#work"><span data-text="Work">Work</span></a>
+      <a href="#tools"><span data-text="Tools">Tools</span></a>
+      <a href="#offer"><span data-text="The offer">The offer</span></a>
+    </nav>
+    <a href="#contact" class="btn btn-sm btn-primary">Free prototype</a>
+  </header>
+
+  <main id="top">
+    <!-- ======================= HERO ======================= -->
+    <section class="hero" data-section data-model="0.38,0,0,0.98,1" data-model-m="0,0.15,0,0.74,1">
+      <div class="hero-copy">
+        <!-- EDIT: your name -->
+        <h1 class="hero-name" aria-label="Reinhard Esteban">
+          <span class="line" data-split="chars">Reinhard</span>
+          <span class="line line-outline" data-split="chars">Esteban</span>
+        </h1>
+
+        <!-- EDIT: your pitch -->
+        <p class="hero-pitch" data-split="words">Software that bigger agencies would charge you three times for.</p>
+
+        <p class="hero-sub" data-reveal>
+          11 systems shipped, including a POS running 9&nbsp;branches offline.
+          <span class="term"><span class="term-prompt" aria-hidden="true">&gt;</span> Next up: your
+            <span class="visually-hidden">POS system, booking platform, dashboard, AI tool or web app.</span>
+            <span class="scramble" aria-hidden="true" data-scramble data-words="POS system|booking platform|dashboard|AI tool|web app">POS system</span><span class="caret" aria-hidden="true"></span></span>
+        </p>
+
+        <div class="hero-cta" data-reveal>
+          <a href="#contact" class="btn btn-primary">Get a free prototype</a>
+          <a href="#work" class="btn">See what I’ve built</a>
+        </div>
+      </div>
+
+      <div class="hero-figure" id="heroFigure" aria-hidden="true">
+        <picture>
+          <source type="image/avif" srcset="assets/images/figure-320.avif?v=2 320w, assets/images/figure-560.avif?v=2 560w, assets/images/figure-840.avif?v=2 840w" sizes="(max-width: 61.24rem) 14.3vh, 24.9vh" />
+          <source type="image/webp" srcset="assets/images/figure-320.webp?v=2 320w, assets/images/figure-560.webp?v=2 560w, assets/images/figure-840.webp?v=2 840w" sizes="(max-width: 61.24rem) 14.3vh, 24.9vh" />
+          <img src="assets/images/figure-320.png?v=2" alt="" class="hero-fallback" id="heroFallback" width="331" height="1076" fetchpriority="high" decoding="async" />
+        </picture>
+      </div>
+
+      <div class="drag-zone" id="dragZone" aria-hidden="true">
+        <span class="drag-hint"><svg viewBox="0 0 24 24" width="14" height="14"><path d="M4 12h16M4 12l4-4M4 12l4 4M20 12l-4-4M20 12l-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Drag to rotate</span>
+      </div>
+
+      <a class="scroll-cue" href="#services" aria-label="Scroll to services"><span>Scroll</span><i aria-hidden="true"></i></a>
+    </section>
+
+    <!-- Proof ticker -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <span>9 branches synced offline</span><span>PayMongo &amp; GCash built in</span><span>AI copilot that writes SQL</span><span>Live CCTV dashboards</span><span>Laravel</span><span>React</span><span>Vue</span><span>Next.js</span><span>Claude &amp; LLM APIs</span><span>Free first prototype</span>
+      </div>
+    </div>
+
+    <!-- ======================= SERVICES ======================= -->
+    <section class="section services" id="services" data-section data-model="-0.52,0,0.55,0.92,1" data-model-m="0,0,0.55,1,0.14">
+      <div class="col-right">
+        <h2 data-split="words">What I can build for you</h2>
+
+        <!-- EDIT: services, each backed by a shipped project -->
+        <ol class="service-list">
+          <li data-reveal>
+            <h3>POS, inventory &amp; multi-branch systems</h3>
+            <p>Sales keep going when the internet drops. Running in 9 branches today.</p>
+            <a class="proof" href="#p-erp">Proof: Multi-Branch ERP &amp; POS</a>
+          </li>
+          <li data-reveal>
+            <h3>Custom AI for your business</h3>
+            <p>Assistants that answer from your own data, read documents and clear the busywork.</p>
+            <a class="proof" href="#p-scratchsql">Proof: ScratchSQL</a>
+          </li>
+          <li data-reveal>
+            <h3>Online booking &amp; payments</h3>
+            <p>Direct 24/7 bookings with PayMongo and GCash. No OTA commission.</p>
+            <a class="proof" href="#p-inn">Proof: CG’s Travellers Inn</a>
+          </li>
+          <li data-reveal>
+            <h3>Dashboards &amp; internal tools</h3>
+            <p>One system in place of spreadsheets and paper forms.</p>
+            <a class="proof" href="#p-mdchr">Proof: MDC HR</a>
+          </li>
+          <li data-reveal>
+            <h3>Websites &amp; sales funnels</h3>
+            <p>Fast brand sites that turn visitors into inquiries and sales.</p>
+            <a class="proof" href="#p-keith">Proof: Keith Kurlander</a>
+          </li>
+        </ol>
+
+        <p class="note" data-light>You deal with me directly: one person who designs it, builds it and supports it after launch.</p>
+
+        <!-- EDIT: numbers -->
+        <dl class="stats" data-reveal>
+          <div><dt>Freelancing since</dt><dd><span data-count="2021" data-from="2000">2021</span></dd></div>
+          <div><dt>Systems shipped</dt><dd><span data-count="11">11</span></dd></div>
+          <div><dt>Branches on one POS</dt><dd><span data-count="9">9</span></dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ======================= HOW I BUILD ======================= -->
+    <section class="section process" id="process" data-section data-model="0.55,0.04,5.75,0.84,1" data-model-m="0,0,5.75,1,0.14">
+      <div class="col-left">
+        <h2 data-split="words">Agency speed, without the agency</h2>
+
+        <!-- EDIT: how you work -->
+        <ul class="practice-list">
+          <li data-reveal>
+            <h3>AI-assisted, human-owned</h3>
+            <p>I build with Claude, but nothing ships until I’ve reviewed, run and understood every line.</p>
+          </li>
+          <li data-reveal>
+            <h3>Your data stays yours</h3>
+            <p>Your data, passwords and customer records never go into an AI tool without your OK.</p>
+          </li>
+          <li data-reveal>
+            <h3>Always on current tech</h3>
+            <p>Current AI models, Laravel, React and Next.js, so nothing is outdated on launch day.</p>
+          </li>
+        </ul>
+
+        <!-- EDIT: stack -->
+        <p class="chips" data-reveal><span>Laravel</span><span>React</span><span>Next.js</span><span>Vue</span><span>Inertia.js</span><span>TypeScript</span><span>PHP</span><span>Python</span><span>PostgreSQL</span><span>MySQL</span><span>Tailwind</span><span>React Native</span><span>Claude &amp; LLM APIs</span></p>
+      </div>
+    </section>
+
+    <!-- ======================= TRACK RECORD ======================= -->
+    <section class="section record" id="record" data-section data-model="-0.55,0,6.8,0.92,1" data-model-m="0,0,6.8,1,0.14">
+      <div class="col-right">
+        <h2 data-split="words">Companies that already trusted me</h2>
+
+        <!-- EDIT: experience -->
+        <ol class="timeline">
+          <li data-reveal>
+            <span class="tl-date">2021 to now</span>
+            <div>
+              <h3>Freelance Software Engineer</h3>
+              <p class="tl-org">Independent · Remote</p>
+              <p>Web apps with third-party APIs, databases and cloud services, delivered end to end.</p>
+            </div>
+          </li>
+          <li data-reveal>
+            <span class="tl-date">2025 to 2026</span>
+            <div>
+              <h3>Senior Software Engineer</h3>
+              <p class="tl-org">Hashed.IT · May 2025 to May 2026</p>
+              <p>AI-integrated systems for local industries, on backends built to scale.</p>
+            </div>
+          </li>
+          <li data-reveal>
+            <span class="tl-date">2025 to 2026</span>
+            <div>
+              <h3>Web Developer</h3>
+              <p class="tl-org">Brandetize · Dec 2025 to Mar 2026</p>
+              <p>Marketing funnels, lead generation and platform upkeep for the company and its clients.</p>
+            </div>
+          </li>
+          <li data-reveal>
+            <span class="tl-date">2025</span>
+            <div>
+              <h3>Web Developer</h3>
+              <p class="tl-org">Onda Fit · Jun to Dec 2025</p>
+              <p>Pioneer developer of a management platform for Philippine sports and wellness hubs, with GCash and Maya payments.</p>
+            </div>
+          </li>
+          <li data-reveal>
+            <span class="tl-date">2025</span>
+            <div>
+              <h3>Software Developer, thesis</h3>
+              <p class="tl-org">Mater Dei College, Bohol · Jan to Apr 2025</p>
+              <p>The college’s platform for equipment borrowing and digital leave requests. Still running.</p>
+            </div>
+          </li>
+        </ol>
+
+        <!-- EDIT: education -->
+        <div class="edu" data-reveal>
+          <h3 class="edu-head">Education</h3>
+          <ul>
+            <li><h4>BS Information Technology</h4><p>Mater Dei College</p></li>
+            <li><h4>Programming &amp; Animation, NCIII</h4><p>San Agustin National High School</p></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================= WORK ======================= -->
+    <section class="section work" id="work" data-section data-model="0,-0.05,9.6,1.15,0.1" data-model-m="0,0,9.6,1,0.08">
+      <div class="work-top">
+        <h2 class="work-head" data-split="words">Systems already running for real businesses</h2>
+      </div>
+
+      <!-- EDIT: featured projects. Screenshots (16:9) live in assets/images/projects/.
+           Projects with a public site are links; private client systems are plain cards. -->
+      <div class="work-grid">
+        <article class="project" id="p-erp" data-reveal>
+          <span class="project-art project-art--center"><picture><source type="image/webp" srcset="assets/images/projects/erp-pos.webp" /><img src="assets/images/projects/erp-pos.jpg" alt="Internet down. Still selling. A hub linked to eight branches; one branch is offline but its sale is saved locally and syncs on reconnect" loading="lazy" decoding="async" width="1280" height="720" /></picture></span>
+          <span class="project-body">
+            <span class="project-title">Multi-Branch ERP &amp; POS</span>
+            <span class="project-line">9 branches keep selling when the internet drops, then sync only the rows that changed. Built and architected solo over 8 months.</span>
+            <span class="project-tags"><span>Laravel</span><span>Inertia.js</span><span>React</span><span>TypeScript</span><span class="tag-private">Private client</span></span>
+          </span>
+        </article>
+        <article class="project" id="p-inn" data-reveal>
+          <span class="project-art project-art--center"><picture><source type="image/webp" srcset="assets/images/projects/travellers-inn.webp" /><img src="assets/images/projects/travellers-inn.jpg" alt="Book direct. A Panglao beach behind a room booking with already-booked dates blocked, a GCash payment button and a booking-confirmed notice" loading="lazy" decoding="async" width="1280" height="720" /></picture></span>
+          <span class="project-body">
+            <span class="project-title">CG’s Travellers Inn</span>
+            <span class="project-line">24/7 direct bookings for rooms, tours and packages, with PayMongo and GCash checkout and zero double bookings.</span>
+            <span class="project-tags"><span>Laravel</span><span>Vue</span><span>Inertia.js</span><span class="tag-private">Private client</span></span>
+          </span>
+        </article>
+        <a class="project" id="p-chicky" href="https://chicky-drab.vercel.app/" target="_blank" rel="noopener" data-reveal>
+          <span class="project-art project-art--center"><picture><source type="image/webp" srcset="assets/images/projects/chicky.webp" /><img src="assets/images/projects/chicky.jpg" alt="Every egg, every door, counted. A 2D cage map with one low-yield door flagged, an AI insight about it and a live CCTV feed" loading="lazy" decoding="async" width="1280" height="720" /></picture><span class="project-go" aria-hidden="true">↗</span></span>
+          <span class="project-body">
+            <span class="project-title">Chicky</span>
+            <span class="project-line">Paper farm logs replaced with live CCTV, egg yields per cage door, a financial ledger and AI insights that flag low-yield doors.</span>
+            <span class="project-tags"><span>Next.js</span><span>Prisma</span><span>Neon</span><span>Live</span></span>
+          </span>
+        </a>
+      </div>
+
+      <!-- EDIT: smaller projects -->
+      <h3 class="more-head" data-reveal>And six more, all shipped</h3>
+      <ul class="more-list">
+        <li data-reveal><a href="https://buzyness.netlify.app/" target="_blank" rel="noopener">
+          <span class="more-name">Buzyness</span>
+          <span class="more-line">Sales and expenses from every app, on one privacy-first dashboard.</span>
+          <span class="more-tags">React · TanStack</span><span class="more-go" aria-hidden="true">↗</span>
+        </a></li>
+        <li id="p-mdchr" data-reveal><a href="https://hr.materdeicollege.com" target="_blank" rel="noopener">
+          <span class="more-name"><abbr title="Mater Dei College">MDC</abbr> HR</span>
+          <span class="more-line">A paper-heavy HR office, digitized.</span>
+          <span class="more-tags">Laravel · Vue</span><span class="more-go" aria-hidden="true">↗</span>
+        </a></li>
+        <li data-reveal><a href="https://prop.materdeicollege.com" target="_blank" rel="noopener">
+          <span class="more-name"><abbr title="Mater Dei College">MDC</abbr> PRMS</span>
+          <span class="more-line">Campus property reservations with automated approvals.</span>
+          <span class="more-tags">Laravel · Blade</span><span class="more-go" aria-hidden="true">↗</span>
+        </a></li>
+        <li data-reveal><a href="https://sec.materdeicollege.com" target="_blank" rel="noopener">
+          <span class="more-name"><abbr title="Mater Dei College">MDC</abbr> SEC</span>
+          <span class="more-line">Event scheduling without clashes between student groups.</span>
+          <span class="more-tags">Laravel · Vue</span><span class="more-go" aria-hidden="true">↗</span>
+        </a></li>
+        <li id="p-keith" data-reveal><a href="https://keithkurlander.com/" target="_blank" rel="noopener">
+          <span class="more-name">Keith Kurlander</span>
+          <span class="more-line">A brand site with automated onboarding and book sales.</span>
+          <span class="more-tags">WordPress</span><span class="more-go" aria-hidden="true">↗</span>
+        </a></li>
+        <li data-reveal><a href="https://freecon-one.vercel.app" target="_blank" rel="noopener">
+          <span class="more-name">Freecon</span>
+          <span class="more-line">An open-source icon library with no dependencies.</span>
+          <span class="more-tags">Open source</span><span class="more-go" aria-hidden="true">↗</span>
+        </a></li>
+      </ul>
+    </section>
+
+    <!-- ======================= DEVELOPER TOOLS ======================= -->
+    <section class="section tools" id="tools" data-section data-model="0,-0.05,10.3,1.12,0.1" data-model-m="0,0,10.3,1,0.08">
+      <h2 class="tools-head" data-split="words">Developer tools I made</h2>
+
+      <!-- EDIT: your own tools. Posters live in assets/images/projects/. -->
+      <div class="tools-grid">
+        <a class="project" id="p-scratchsql" href="https://scratch-sql.vercel.app/" target="_blank" rel="noopener" data-reveal>
+          <span class="project-art project-art--poster"><picture><source type="image/webp" srcset="assets/images/projects/scratchsql.webp" /><img src="assets/images/projects/scratchsql.jpg" alt="ScratchSQL poster: Draft, Connect, Export, beside linked users, posts and comments tables and the Laravel migration they generate" loading="lazy" decoding="async" width="1280" height="720" /></picture><span class="project-go" aria-hidden="true">↗</span></span>
+          <span class="project-body">
+            <span class="project-title">ScratchSQL</span>
+            <span class="project-line">Draw a database, and an AI copilot turns it into production-ready Laravel migrations and SQL in seconds. Built for teams to design together.</span>
+            <span class="project-tags"><span>Next.js</span><span>Prisma</span><span>Supabase</span><span>Live</span></span>
+          </span>
+        </a>
+        <a class="project" id="p-adit" href="https://ad-it.wasmer.app/" target="_blank" rel="noopener" data-reveal>
+          <span class="project-art project-art--poster"><picture><source type="image/webp" srcset="assets/images/projects/ad-it.webp" /><img src="assets/images/projects/ad-it.jpg" alt="Ad-it end card: You built it. Now, Ad-it, beside three generated project ads" loading="lazy" decoding="async" width="1280" height="720" /></picture><span class="project-go" aria-hidden="true">↗</span></span>
+          <span class="project-body">
+            <span class="project-title">Ad-it</span>
+            <span class="project-line">Paste a GitHub address, get a video ad: 20+ templates, a voiceover, music and every size you post. No sign-up.</span>
+            <span class="project-tags"><span>Puppeteer</span><span>ffmpeg</span><span>Node.js</span><span>Live</span></span>
+          </span>
+        </a>
+        <a class="project" id="p-unflatten" href="https://unflatten.wasmer.app/" target="_blank" rel="noopener" data-reveal>
+          <span class="project-art project-art--poster project-art--light"><picture><source type="image/webp" srcset="assets/images/projects/unflatten.webp" /><img src="assets/images/projects/unflatten.png" alt="Unflatten editing a flat iced latte poster as layers, on desktop and phone" loading="lazy" decoding="async" width="1200" height="820" /></picture><span class="project-go" aria-hidden="true">↗</span></span>
+          <span class="project-body">
+            <span class="project-title">Unflatten</span>
+            <span class="project-line">Turns a flat poster back into editable layers: every line of text, photo, shape and cut-out. Runs entirely in your browser.</span>
+            <span class="project-tags"><span>ONNX Runtime</span><span>Tesseract</span><span>WebGPU</span><span>Live</span></span>
+          </span>
+        </a>
+      </div>
+    </section>
+
+    <!-- ======================= THE OFFER ======================= -->
+    <section class="section offer" id="offer" data-section data-model="0,-0.05,11,1.1,0" data-model-m="0,0,11,1,0">
+      <div class="offer-card" data-reveal>
+        <h2 class="offer-title" data-split="words">See it working before you pay a peso.</h2>
+        <p class="offer-lede">No gamble on a developer you just found. I prove it first.</p>
+
+        <!-- EDIT: the offer steps -->
+        <ol class="steps">
+          <li data-reveal>
+            <span class="step-num">01</span>
+            <h3>Tell me what’s broken</h3>
+            <p>A short message or call about what’s slowing you down. No spec needed.</p>
+          </li>
+          <li data-reveal>
+            <span class="step-num">02</span>
+            <h3>Get a free working prototype</h3>
+            <p>A clickable prototype of the screen that matters most, built on your real workflow.</p>
+          </li>
+          <li data-reveal>
+            <span class="step-num">03</span>
+            <h3>Love it? We build it.</h3>
+            <p>We agree a fixed price and timeline. Don’t like it? Walk away, no invoice.</p>
+          </li>
+        </ol>
+        <a href="#contact" class="btn btn-primary btn-lg">Claim your free prototype</a>
+      </div>
+    </section>
+
+    <!-- ======================= CONTACT ======================= -->
+    <section class="section contact" id="contact" data-section data-model="0.5,0,12.25,0.95,1" data-model-m="0,0,12.25,1,0.14">
+      <div class="col-left">
+        <h2 class="contact-title" data-split="words">Get your free prototype.</h2>
+        <p class="contact-lede" data-reveal>Tell me what’s slowing your business down. I’ll reply within a day, then build you a working prototype.</p>
+
+        <!-- The form opens the visitor's own email app with the message filled in (no server needed) -->
+        <form class="brief" id="brief" data-email="rei.nhard3367@gmail.com" data-reveal>
+          <div class="field"><label for="f-name">Your name</label><input id="f-name" name="name" autocomplete="name" required /></div>
+          <div class="field"><label for="f-email">Your email</label><input id="f-email" name="email" type="email" autocomplete="email" required /></div>
+          <div class="field field-wide"><label for="f-msg">What’s slowing you down?</label><textarea id="f-msg" name="message" rows="4" required placeholder="We track stock in spreadsheets across 3 branches and…"></textarea></div>
+          <button class="btn btn-primary btn-lg" type="submit">Request my free prototype</button>
+        </form>
+
+        <!-- EDIT: email / social profiles -->
+        <div class="contact-direct" data-reveal>
+          <p>Or email me directly:</p>
+          <a class="contact-email" href="mailto:rei.nhard3367@gmail.com">rei.nhard3367@gmail.com</a>
+          <button class="btn btn-sm" type="button" id="copyEmail" data-email="rei.nhard3367@gmail.com">Copy email</button>
+        </div>
+
+        <ul class="socials" data-reveal>
+          <li><a href="https://github.com/esyot" target="_blank" rel="noopener"><span class="social-name"><svg class="social-icon" aria-hidden="true" focusable="false"><use href="#i-github"/></svg>GitHub</span><span class="social-handle">esyot</span></a></li>
+          <li><a href="https://www.linkedin.com/in/reinhard-esteban/" target="_blank" rel="noopener"><span class="social-name"><svg class="social-icon" aria-hidden="true" focusable="false"><use href="#i-linkedin"/></svg>LinkedIn</span><span class="social-handle">/in/reinhard-esteban</span></a></li>
+          <li><a href="https://facebook.com/reinhard.esteban" target="_blank" rel="noopener"><span class="social-name"><svg class="social-icon" aria-hidden="true" focusable="false"><use href="#i-facebook"/></svg>Facebook</span><span class="social-handle">/reinhard.esteban</span></a></li>
+          <li><a href="https://instagram.com/esyyyot" target="_blank" rel="noopener"><span class="social-name"><svg class="social-icon" aria-hidden="true" focusable="false"><use href="#i-instagram"/></svg>Instagram</span><span class="social-handle">@esyyyot</span></a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-big" aria-hidden="true"><span>Let’s</span><span>build it</span></p>
+    <div class="footer-row">
+      <p class="footer-mark">© <span id="year"></span> Reinhard Esteban</p>
+      <p><a href="assets/Reinhard-Esteban-Resume.pdf" download>Download CV</a></p>
+      <p>Taking new projects</p>
+      <a href="#top">Back to top</a>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/ui.js" defer></script>
+  <!-- 3D only where it pays off; lite devices keep the still portrait. Browsers without
+       modules or import maps fall back to the portrait too. -->
+  <script type="module">
+    if (window.__boot.lite) window.__boot.no3d();
+    else import("./js/scene.js").catch((err) => { console.warn("3D unavailable, keeping the portrait.", err); window.__boot.no3d(); });
+  </script>
+  <script nomodule>window.__boot.no3d();</script>
+</body>
 </html>

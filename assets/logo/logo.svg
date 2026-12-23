@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Reinhard Esteban</title>
+  <!-- heavy R with a text cursor on a sky-blue tile -->
+  <rect width="64" height="64" rx="17" fill="#38bdf8"/>
+  <path d="M16 47V17h12.5a9 9 0 0 1 0 18H16M28 35l10 12" fill="none" stroke="#060b14" stroke-width="6.5" stroke-linejoin="round"/>
+  <rect x="43" y="42.5" width="9" height="5" fill="#060b14"/>
+</svg>

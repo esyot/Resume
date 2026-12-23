@@ -1,29 +1,14 @@
-# RestebanResume
+# Reinhard Esteban · portfolio
 
-This template should help get you started developing with Vue 3 in Vite.
+A static, single-page portfolio: plain HTML, CSS and JavaScript with a WebGL figure (three.js from a CDN). No build step.
 
-## Recommended IDE Setup
+- `index.html` · the page
+- `css/` · tokens, base and page styles
+- `js/` · page behaviour (`ui.js`) and the 3D scene (`scene.js`, `props.js`, `body.js`)
+- `assets/` · images, project posters, the 3D model, logo and the resume PDF
+- `sw.js` · service worker (network-first for HTML/CSS/JS, cache-first for images and the model). Bump `VERSION` after replacing an image under the same file name.
 
-[VSCode](https://code.visualstudio.com/) + [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+Deployed on Vercel from `main`; `vercel.json` turns off the build, serves the folder as is, sets cache headers and redirects the old site's URLs.
+The previous Vue version of the site is kept on the `old-vue-site` branch.
 
-## Customize configuration
-
-See [Vite Configuration Reference](https://vite.dev/config/).
-
-## Project Setup
-
-```sh
-npm install
-```
-
-### Compile and Hot-Reload for Development
-
-```sh
-npm run dev
-```
-
-### Compile and Minify for Production
-
-```sh
-npm run build
-```
+Run locally: `python3 -m http.server` in this folder, then open http://localhost:8000.

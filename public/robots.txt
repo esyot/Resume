@@ -1,7 +1,0 @@
-text
-Copy
-Download
-User-agent: *
-Allow: /
-
-Sitemap: https://resteban-resume.vercel.app/sitemap.xml
