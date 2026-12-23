@@ -6,7 +6,7 @@ import { RoomEnvironment } from "three/addons/environments/RoomEnvironment.js";
 import { createProps } from "./props.js";
 import { rigBody, createBodyDriver } from "./body.js";
 
-const MODEL_URL = "assets/3d/model-web.glb?v=2"; // meshopt + WebP build of source/model.glb (~500k tris, 4K colour map)
+const MODEL_URL = "assets/3d/model-web.glb?v=reinhard2"; // meshopt + WebP build of source/model.glb (~500k tris, 4K colour map)
 
 const MODEL_BYTES = 4.64e6; // used for progress when the server sends no Content-Length
 

@@ -2,9 +2,10 @@
    - HTML, CSS, JS (files you edit): network first, cached copy if offline, so edits show at once.
    - Images, the 3D model, fonts, three.js from the CDN (rarely change): cache first.
    Bump VERSION after replacing an image or the model under the same file name. */
-const VERSION = "v10";
-const STATIC = `static-${VERSION}`;
-const RUNTIME = `runtime-${VERSION}`;
+const SITE = "reinhard"; // keeps this site's caches apart from other resumes built on the same template
+const VERSION = "v11";
+const STATIC = `${SITE}-static-${VERSION}`;
+const RUNTIME = `${SITE}-runtime-${VERSION}`;
 
 const SHELL = [
   "./",
@@ -16,7 +17,7 @@ const SHELL = [
   "js/scene.js",
   "js/props.js",
   "js/body.js",
-  "assets/logo/favicon.svg",
+  "assets/logo/favicon.svg?v=reinhard4",
   "manifest.webmanifest",
 ];
 

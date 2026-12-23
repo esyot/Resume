@@ -71,7 +71,7 @@
         d.head.appendChild(l);
       }
       if (!lite) {
-        hint("preload", "assets/3d/model-web.glb?v=2", { as: "fetch", crossorigin: "anonymous", type: "model/gltf-binary", fetchpriority: "high" });
+        hint("preload", "assets/3d/model-web.glb?v=reinhard2", { as: "fetch", crossorigin: "anonymous", type: "model/gltf-binary", fetchpriority: "high" });
         var cdn = "https://cdn.jsdelivr.net/npm/three@0.170.0/";
         ["build/three.module.min.js", "examples/jsm/loaders/GLTFLoader.js", "examples/jsm/utils/BufferGeometryUtils.js",
          "examples/jsm/libs/meshopt_decoder.module.js", "examples/jsm/environments/RoomEnvironment.js",
@@ -156,9 +156,9 @@
     })();
   </script>
 
-  <link rel="icon" href="assets/logo/favicon.svg?v=4" type="image/svg+xml" />
-  <link rel="icon" href="assets/logo/favicon-32.png?v=4" sizes="32x32" type="image/png" />
-  <link rel="apple-touch-icon" href="assets/logo/apple-touch-icon.png?v=4" />
+  <link rel="icon" href="assets/logo/favicon.svg?v=reinhard4" type="image/svg+xml" />
+  <link rel="icon" href="assets/logo/favicon-32.png?v=reinhard4" sizes="32x32" type="image/png" />
+  <link rel="apple-touch-icon" href="assets/logo/apple-touch-icon.png?v=reinhard4" />
   <link rel="manifest" href="manifest.webmanifest" />
 
   <!-- Warm up third-party connections before they are needed -->
@@ -168,7 +168,7 @@
 
   <!-- Hero portrait: right-sized, modern format, highest priority -->
   <link rel="preload" as="image" type="image/avif" fetchpriority="high"
-        imagesrcset="assets/images/figure-320.avif?v=2 320w, assets/images/figure-560.avif?v=2 560w, assets/images/figure-840.avif?v=2 840w"
+        imagesrcset="assets/images/figure-320.avif?v=reinhard2 320w, assets/images/figure-560.avif?v=reinhard2 560w, assets/images/figure-840.avif?v=reinhard2 840w"
         imagesizes="(max-width: 61.24rem) 14.3vh, 24.9vh" />
 
   <!-- Styles fetched in parallel (no @import waterfall) -->
@@ -262,9 +262,9 @@
 
       <div class="hero-figure" id="heroFigure" aria-hidden="true">
         <picture>
-          <source type="image/avif" srcset="assets/images/figure-320.avif?v=2 320w, assets/images/figure-560.avif?v=2 560w, assets/images/figure-840.avif?v=2 840w" sizes="(max-width: 61.24rem) 14.3vh, 24.9vh" />
-          <source type="image/webp" srcset="assets/images/figure-320.webp?v=2 320w, assets/images/figure-560.webp?v=2 560w, assets/images/figure-840.webp?v=2 840w" sizes="(max-width: 61.24rem) 14.3vh, 24.9vh" />
-          <img src="assets/images/figure-320.png?v=2" alt="" class="hero-fallback" id="heroFallback" width="331" height="1076" fetchpriority="high" decoding="async" />
+          <source type="image/avif" srcset="assets/images/figure-320.avif?v=reinhard2 320w, assets/images/figure-560.avif?v=reinhard2 560w, assets/images/figure-840.avif?v=reinhard2 840w" sizes="(max-width: 61.24rem) 14.3vh, 24.9vh" />
+          <source type="image/webp" srcset="assets/images/figure-320.webp?v=reinhard2 320w, assets/images/figure-560.webp?v=reinhard2 560w, assets/images/figure-840.webp?v=reinhard2 840w" sizes="(max-width: 61.24rem) 14.3vh, 24.9vh" />
+          <img src="assets/images/figure-320.png?v=reinhard2" alt="" class="hero-fallback" id="heroFallback" width="331" height="1076" fetchpriority="high" decoding="async" />
         </picture>
       </div>
 
